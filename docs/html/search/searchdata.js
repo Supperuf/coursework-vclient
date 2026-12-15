@@ -1,9 +1,10 @@
 var indexSectionsWithContent =
 {
-  0: "clmnoprsv~",
+  0: "cdelmnoprsv~",
   1: "nsv",
   2: "mnsv",
-  3: "clmnoprs~"
+  3: "cdelmnoprs~",
+  4: "es"
 };
 
 var indexSectionNames =
@@ -11,14 +12,16 @@ var indexSectionNames =
   0: "all",
   1: "classes",
   2: "files",
-  3: "functions"
+  3: "functions",
+  4: "variables"
 };
 
 var indexSectionLabels =
 {
-  0: "All",
-  1: "Classes",
-  2: "Files",
-  3: "Functions"
+  0: "Указатель",
+  1: "Классы",
+  2: "Файлы",
+  3: "Функции",
+  4: "Переменные"
 };
 

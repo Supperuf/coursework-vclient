@@ -1,12 +1,14 @@
 cmake_minimum_required(VERSION 3.10)
-project(VClient)
-
+project(VClient LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
-
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
 find_package(OpenSSL REQUIRED)
-
-file(GLOB SOURCES "src/*.cpp")
-
-add_executable(vclient ${SOURCES})
-
-target_link_libraries(vclient PRIVATE OpenSSL::Crypto)
+add_library(vclient_modules src/NetworkService.cpp src/Sha1Auth.cpp src/VectorLoader.cpp)
+target_link_libraries(vclient_modules PUBLIC OpenSSL::Crypto)
+add_executable(vclient src/main.cpp)
+target_link_libraries(vclient PRIVATE vclient_modules)
+add_executable(run_tests tests/test_main.cpp)
+target_link_libraries(run_tests PRIVATE vclient_modules)
+target_compile_options(run_tests PRIVATE -UNDEBUG)
+enable_testing()
+add_test(NAME unit_tests COMMAND run_tests)

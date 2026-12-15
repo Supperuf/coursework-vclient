@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['printhelp_0',['printHelp',['../main_8cpp.html#a0d20b69b0ad703df78459e1033d5c1d4',1,'main.cpp']]]
+  ['networkservice_0',['networkservice',['../classNetworkService.html#ae37f04d34a43632252cb6bb153b38caf',1,'NetworkService::NetworkService()'],['../classNetworkService.html#ad5ea58529072ca4ec79cddc50c192fee',1,'NetworkService::NetworkService(const NetworkService &amp;)=delete']]]
 ];

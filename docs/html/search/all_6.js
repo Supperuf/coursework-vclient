@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['receiveresults_0',['receiveResults',['../classNetworkService.html#ab2592f071c29e33691aed43eb4598a8c',1,'NetworkService']]],
-  ['receivetext_1',['receiveText',['../classNetworkService.html#a4e2c9489155806a646269ac897720c69',1,'NetworkService']]]
+  ['openconnection_0',['openConnection',['../classNetworkService.html#ae67dc098d091a01e3e1c3e41c8696ae4',1,'NetworkService']]],
+  ['operator_3d_1',['operator=',['../classNetworkService.html#acdda774f77f2a5344d3660e9ff42b686',1,'NetworkService']]]
 ];

@@ -4,10 +4,11 @@
 #include <vector>
 #include <string>
 #include <cmath>
+#include <cstdio>
 #include <cctype>
 #include <stdexcept>
 
-// Подключаем твои заголовочные файлы
+// Заголовочные файлы тестируемых модулей.
 #include "../src/Sha1Auth.h"
 #include "../src/VectorLoader.h"
 #include "../src/NetworkService.h"
@@ -47,8 +48,8 @@ int main() {
                 break;
             }
         }
-        assert(is_upper == true);
-        std::cout << "[PASS] Т02: Хеш состоит только из заглавных букв" << std::endl;
+        assert(is_upper && result.size() == 40 && result.find_first_not_of("0123456789ABCDEF") == std::string::npos);
+        std::cout << "[PASS] Т02: Хеш содержит 40 шестнадцатеричных цифр верхнего регистра" << std::endl;
         passed++;
     }
 
@@ -111,7 +112,27 @@ int main() {
         passed++;
     }
 
+    // --- ТЕСТ 7: Некорректный размер вектора ---
+    {
+        createTestFile("invalid_test.txt", "1\n-2 1 2\n");
+        bool rejected = false;
+        try { VectorLoader::load("invalid_test.txt"); } catch (const std::runtime_error&) { rejected = true; }
+        std::remove("invalid_test.txt");
+        assert(rejected);
+        std::cout << "[PASS] Т07: Отрицательный размер вектора" << std::endl;
+        passed++;
+    }
+    // --- ТЕСТ 8: Недостаточное число элементов ---
+    {
+        createTestFile("short_test.txt", "1\n3 1 2\n");
+        bool rejected = false;
+        try { VectorLoader::load("short_test.txt"); } catch (const std::runtime_error&) { rejected = true; }
+        std::remove("short_test.txt");
+        assert(rejected);
+        std::cout << "[PASS] Т08: Недостаточное число элементов" << std::endl;
+        passed++;
+    }
     std::cout << "===============================" << std::endl;
-    std::cout << "ВСЕ ТЕСТЫ ПРОЙДЕНЫ УСПЕШНО: " << passed << " из 6" << std::endl;
+    std::cout << "ВСЕ ТЕСТЫ ПРОЙДЕНЫ УСПЕШНО: " << passed << " из 8" << std::endl;
     return 0;
 }

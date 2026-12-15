@@ -1,3 +1,6 @@
+/** @file Sha1Auth.cpp
+ * @brief Вычисление SHA-1 средствами OpenSSL.
+ */
 #include "Sha1Auth.h"
 #include <openssl/sha.h>
 #include <sstream>

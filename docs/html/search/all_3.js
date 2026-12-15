@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['networkservice_0',['networkservice',['../classNetworkService.html',1,'NetworkService'],['../classNetworkService.html#ae37f04d34a43632252cb6bb153b38caf',1,'NetworkService::NetworkService()']]],
-  ['networkservice_2ecpp_1',['NetworkService.cpp',['../NetworkService_8cpp.html',1,'']]],
-  ['networkservice_2eh_2',['NetworkService.h',['../NetworkService_8h.html',1,'']]]
+  ['load_0',['load',['../classVectorLoader.html#ab258e8c94af01b2648a4ac2594498f5b',1,'VectorLoader']]],
+  ['loadcredentials_1',['loadCredentials',['../main_8cpp.html#a88e4c145e2339b09931d3d3e9d252fcd',1,'main.cpp']]]
 ];

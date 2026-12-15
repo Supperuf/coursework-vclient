@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['load_0',['load',['../classVectorLoader.html#ab258e8c94af01b2648a4ac2594498f5b',1,'VectorLoader']]]
+  ['defaultconfig_0',['defaultConfig',['../main_8cpp.html#a6dae3149bfff31c8f820ab3a6af73cfd',1,'main.cpp']]]
 ];
